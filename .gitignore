@@ -1,0 +1,11 @@
+.DS_STORE
+node_modules
+static
+.module-cache
+*.log*
+
+
+# Build artifacts
+.pnpm-store
+dist
+node_modules
